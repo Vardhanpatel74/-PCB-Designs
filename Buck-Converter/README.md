@@ -22,19 +22,44 @@ A power electronics design exercise using KiCad 10 and the Texas Instruments TPS
 - Copper pours and ground stitching vias for current return and heat spreading.
 - Screw terminals and output status LED.
 
-## Design previews
+## 3D PCB views
 
-![Schematic](Images/Schematic.svg)
+<table>
+<tr><th>Top view</th><th>Bottom view</th></tr>
+<tr><td><img src="Images/3D-Top.png" alt="3D top view of the buck converter" width="480"></td><td><img src="Images/3D-Bottom.png" alt="3D bottom view of the buck converter" width="480"></td></tr>
+</table>
 
-![PCB layout](Images/PCB-Layout.svg)
+Original KiCad 3D design screenshots show the board with the available component models. These are design renders, not photographs of a fabricated assembly.
 
-| Top (bare board) | Bottom (bare board) |
+## Schematic
+
+![Buck converter schematic](Images/Schematic-Screenshot.png)
+
+[View the vector schematic](Images/Schematic.svg)
+
+## PCB layout
+
+![All layers](Images/All-Layers.png)
+
+| Top copper | Bottom copper |
 |---|---|
-| ![Top](Images/Bare-Board-Top.png) | ![Bottom](Images/Bare-Board-Bottom.png) |
+| ![Top copper](Images/Top-Copper.png) | ![Bottom copper](Images/Bottom-Copper.png) |
+
+### Individual PCB layers
+
+| Top side | Bottom side |
+|---|---|
+| [Copper](Images/Top-Copper.png) | [Copper](Images/Bottom-Copper.png) |
+| [Solder mask](Images/Top-Solder-Mask.png) | [Solder mask](Images/Bottom-Solder-Mask.png) |
+| [Paste](Images/Top-Paste.png) | [Paste](Images/Bottom-Paste.png) |
+| [Silkscreen](Images/Top-Silkscreen.png) | Not included in original screenshots |
+
+- [All PCB layers](Images/All-Layers.png)
+- [Vector PCB layout](Images/PCB-Layout.svg)
 
 ## Files
 
 - [KiCad source files](KiCad-Files/)
 - [Schematic-generated BOM](Documentation/BOM.csv)
 
-The 2 A rating is a design target, not a measured result. The schematic uses a generic Zener symbol for the input transient-protection diode; confirm the intended TVS part and ratings before fabrication. Bare-board renders omit component models.
+The 2 A rating is a design target, not a measured result. The schematic uses a generic Zener symbol for the input transient-protection diode; confirm the intended TVS part and ratings before fabrication.

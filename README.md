@@ -11,7 +11,7 @@ A collection of original hardware design projects developed in KiCad, demonstrat
 
 ## Project previews
 
-<table><tr><td><img src="Buck-Converter/Images/Bare-Board-Top.png" width="360" alt="Buck converter board preview"></td><td><img src="Smart-Agriculture-System/Images/3D-Top.png" width="360" alt="Smart agriculture board preview"></td></tr></table>
+<table><tr><td><img src="Buck-Converter/Images/3D-Top.png" width="360" alt="Buck converter 3D design view"></td><td><img src="Smart-Agriculture-System/Images/3D-Top.png" width="360" alt="Smart agriculture board preview"></td></tr></table>
 
 ## Repository structure
 
