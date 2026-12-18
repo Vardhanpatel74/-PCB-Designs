@@ -1,0 +1,8 @@
+*.kicad_prl
+*.lck
+*-backups/
+.history/
+_restore_backup_*/
+*.gbr
+*.gbrjob
+*.drl
